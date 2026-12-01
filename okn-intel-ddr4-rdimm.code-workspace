@@ -1,23 +1,32 @@
 {
-  "folders": [
-    {
-      "name": "edk2-MT86_11.7",
-      "path": "."
-    }
-  ],
-  "settings": {
-    "C_Cpp.exclusionPolicy": "checkFolders",
-    "C_Cpp.files.exclude": {
-      "**/Build/": true,
-      "**/uMemTest86Pkg/Okn/HostTests/": true,
-      "**/Library/OKN/Platforms/Backends/OknDdr5Backend/": true,
-      "**/Library/OKN/Platforms/Backends/OknHygonBackend/": true,
-      "**/Library/OKN/Platforms/Profiles/OknDdr5SodimmProfile/": true,
-      "**/Library/OKN/Platforms/Profiles/OknDdr5UdimmProfile/": true,
-      "**/Library/OKN/Platforms/Profiles/OknHygonDdr5Profile/": true,
-      "**/Library/OKN/Platforms/Profiles/OknLpddr5Profile/": true,
-      "**/Library/OKN/SpdLibs/OknDdr5SpdLib/": true,
-      "**/Library/OKN/SpdLibs/OknLpddr5SpdLib/": true
-    }
-  }
+	"folders": [
+		{
+			"name": "edk2-MT86_11.7",
+			"path": "."
+		}
+	],
+	"settings": {
+		"C_Cpp.exclusionPolicy": "checkFolders",
+		"C_Cpp.files.exclude": {
+			"**/Build/": true,
+			"**/uMemTest86Pkg/Okn/HostTests/": true,
+			"**/Library/OKN/Platforms/Backends/OknDdr5Backend/": true,
+			"**/Library/OKN/Platforms/Backends/OknHygonBackend/": true,
+			"**/Library/OKN/Platforms/Profiles/OknDdr5SodimmProfile/": true,
+			"**/Library/OKN/Platforms/Profiles/OknDdr5UdimmProfile/": true,
+			"**/Library/OKN/Platforms/Profiles/OknHygonDdr5Profile/": true,
+			"**/Library/OKN/Platforms/Profiles/OknLpddr5Profile/": true,
+			"**/Library/OKN/SpdLibs/OknDdr5SpdLib/": true,
+			"**/Library/OKN/SpdLibs/OknLpddr5SpdLib/": true
+		},
+		"C_Cpp.default.forcedInclude": [
+			"${workspaceFolder}/Build/MemTest86-site-Okn/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86SiteOkn/DEBUG/MemTest86SiteX64StrDefs.h",
+			"${workspaceFolder}/Build/MemTest86-site/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86Site/DEBUG/MemTest86SiteX64StrDefs.h"
+		],
+		"C_Cpp.default.includePath": [
+			"${workspaceFolder}/**",
+			"${workspaceFolder}/Build/MemTest86-site-Okn/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86SiteOkn/DEBUG",
+			"${workspaceFolder}/Build/MemTest86-site/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86Site/DEBUG"
+		]
+	}
 }
