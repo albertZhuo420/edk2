@@ -6,10 +6,13 @@
 		}
 	],
 	"settings": {
-		"C_Cpp.exclusionPolicy": "checkFolders",
+		"C_Cpp.exclusionPolicy": "checkFilesAndFolders",
 		"C_Cpp.files.exclude": {
 			"**/Build/": true,
 			"**/uMemTest86Pkg/Okn/HostTests/": true,
+			"**/uMemTest86Pkg/Okn/HostTests": true,
+			"**/uMemTest86Pkg/Okn/HostTestsTmp/": true,
+			"**/uMemTest86Pkg/Okn/HostTestsTmp": true,
 			"**/Library/OKN/Platforms/Backends/OknDdr4Backend/": true,
 			"**/Library/OKN/Platforms/Backends/OknHygonBackend/": true,
 			"**/Library/OKN/Platforms/Profiles/OknDdr4RdimmProfile/": true,
@@ -17,7 +20,11 @@
 			"**/Library/OKN/Platforms/Profiles/OknDdr5UdimmProfile/": true,
 			"**/Library/OKN/Platforms/Profiles/OknHygonDdr5Profile/": true,
 			"**/Library/OKN/SpdLibs/OknDdr4SpdLib/": true,
-			"**/Library/OKN/SpdLibs/OknDdr5SpdLib/": true
+			"**/Library/OKN/SpdLibs/OknDdr5SpdLib/": true,
+			"**/uMemTest86Pkg/Okn/Docs/core-refactoring/validation/logs/": true,
+			"**/uMemTest86Pkg/Okn/Docs/core-refactoring/validation/logs": true,
+			"**/uMemTest86Pkg/Okn/Docs/core-refactoring/validation/**": true,
+			"**/uMemTest86Pkg/Okn/Docs/**/*.c": true
 		},
 		"C_Cpp.default.forcedInclude": [
 			"${workspaceFolder}/Build/MemTest86-site-Okn/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86SiteOkn/DEBUG/MemTest86SiteX64StrDefs.h",
@@ -27,6 +34,13 @@
 			"${workspaceFolder}/**",
 			"${workspaceFolder}/Build/MemTest86-site-Okn/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86SiteOkn/DEBUG",
 			"${workspaceFolder}/Build/MemTest86-site/DEBUG_GCC5/X64/uMemTest86Pkg/uMemTest86Site/DEBUG"
-		]
+		],
+		"search.exclude": {
+			"**/Build/**": true,
+			"**/uMemTest86Pkg/Okn/HostTests/**": true,
+			"**/uMemTest86Pkg/Okn/HostTestsTmp/**": true,
+			"**/uMemTest86Pkg/Okn/Docs/core-refactoring/validation/logs/**": true,
+			"**/uMemTest86Pkg/Okn/Docs/**/*.c": true
+		}
 	}
 }
